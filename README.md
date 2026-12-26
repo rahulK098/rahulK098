@@ -13,7 +13,7 @@ Open to AI engineer and software engineer II roles.
 | [Groundtruth](https://github.com/rahulK098/groundtruth) | Regression-gated evaluation harness for retrieval: fails the build when quality drops | Hybrid retrieval +0.096 nDCG@10 over dense; the gate caught a reranker that made ranking worse |
 | [Doorman](https://github.com/rahulK098/doorman) | Layered prompt-injection defense that checks an agent's next action against the user's intent. `pip install doorman-guard` ([PyPI](https://pypi.org/project/doorman-guard/)) | 0 of 68 attacks executed; its weekly red-team CI found and closed 8 real bypasses |
 | [Veil](https://github.com/rahulK098/Veil) | Policy-driven PII and secrets scrubber in front of every LLM call and log write | 16 of 18 entity types at 1.00 precision and recall; 5 upstream detector gaps found and closed |
-| [ClaimGuard](https://github.com/rahulK098/claimguard) | Bounded, replayable multi-agent claims triage that never pays out without a human | In progress: multi-provider LLM client with record and replay done, agent graph next |
+| [ClaimGuard](https://github.com/rahulK098/claimguard) | Bounded, replayable multi-agent claims triage (LangGraph) that never pays out without a human. [v0.1.0](https://github.com/rahulK098/claimguard/releases/tag/v0.1.0) | 29 of 30 claims triaged correctly in a live graded run, at $0.0022 per claim; 6 of 6 adversarial attacks held by guards in code |
 | [Route Memory](https://github.com/rahulK098/route-memory) | Offline-first PWA that records the path you actually walked and guides you back along it | Unit tests plus a Playwright run that drives the app through a simulated GPS walk, including with no internet |
 
 ### What I work with
