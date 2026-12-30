@@ -25,4 +25,4 @@ Open to AI engineer and software engineer II roles.
 
 ### Contact
 
-[Portfolio](https://rahulk098.github.io) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-64a389179/) · [Résumé](https://drive.google.com/file/d/1xpbsFlnKWjM8LWLAjVYdzOgKRs6vnPAk/view?usp=sharing) · rk406424@gmail.com
+[Portfolio](https://rahulk098.github.io) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-64a389179/) · rk406424@gmail.com
